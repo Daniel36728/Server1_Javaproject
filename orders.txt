@@ -1,0 +1,10 @@
+Sat May 16 16:23:43 EEST 2026 | IP: /127.0.0.1 | Order: Burger, 1 | Total: $50.00
+Sun May 17 11:28:23 EEST 2026 | IP: /127.0.0.1 | Order: Fries, 1 | Total: $9.99
+Sun May 17 11:28:45 EEST 2026 | IP: /127.0.0.1 | Order: Fries, 1  | Total: $5.00
+Sun May 17 11:40:28 EEST 2026 | IP: /127.0.0.1 | Order: Fries, 1  | Total: $9.99
+Sun May 17 11:43:51 EEST 2026 | IP: /127.0.0.1 | Order: Fries, 1 | Total: $9.99
+Sun May 17 11:44:22 EEST 2026 | IP: /127.0.0.1 | Order: HamBurger, 1, Fries, 2 | Total: $69.98
+Sun May 17 11:49:05 EEST 2026 | IP: /127.0.0.1 | Order: Iced Coffee, 2, Large CheeseBruger, 2, Fries, 2, Soda, 1, HamBurger, 1 | Total: $132.22
+Sun May 17 11:49:26 EEST 2026 | IP: /127.0.0.1 | Order: CheeseBurger, 1  | Total: $0.00
+Sun May 17 11:50:35 EEST 2026 | IP: /127.0.0.1 | Order: Large CheeseBurger, 2 | Total: $180.00
+Sun May 17 11:51:14 EEST 2026 | IP: /127.0.0.1 | Order: Soda, 4  | Total: $12.48
